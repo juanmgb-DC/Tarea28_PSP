@@ -1,0 +1,25 @@
+
+
+nc localhost 6666
+hola
+ERR Comando no valido
+50
+MAYOR
+60
+MAYOR
+80
+MAYOR
+90
+MAYOR
+97
+MENOR
+96
+MENOR
+94
+MENOR
+93
+MENOR
+92
+MENOR
+91
+ACIERTO en 10 intentos
