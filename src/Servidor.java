@@ -39,7 +39,7 @@ class ManejadorCliente implements Runnable {
                 String mensaje = linea.trim();
 
                 if (mensaje.equalsIgnoreCase("ADIOS")) {
-                    out.println("Ok Hasta luego");
+                    out.println("OK Hasta luego");
                     break;
                 }
 
@@ -57,7 +57,7 @@ class ManejadorCliente implements Runnable {
                         intentos = 0;
                     }
                 } catch (NumberFormatException e) {
-                    out.println("ERR Comando no valido");
+                    out.println("ERR Comando no válido");
                 }
             }
         } catch (IOException e) {
